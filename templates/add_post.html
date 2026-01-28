@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 class="page-title">Add New Content</h2>
+
+<div class="card">
+    <form method="post">
+        <label>Title</label>
+        <input type="text" name="title" required>
+
+        <label>Content</label>
+        <textarea name="content" required></textarea>
+
+        <button type="submit" class="btn">Save</button>
+    </form>
+</div>
+{% endblock %}

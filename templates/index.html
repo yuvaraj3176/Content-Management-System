@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 class="page-title">All Contents</h2>
+
+{% if posts %}
+    {% for post in posts %}
+        <div class="card">
+            <h3>{{ post.title }}</h3>
+            <p>{{ post.content }}</p>
+
+            <div class="actions">
+                <a href="/edit/{{ post.id }}" class="btn" title="Edit">✏️ Edit</a>
+                <a href="/delete/{{ post.id }}" class="btn danger" title="Delete">🗑️ Delete</a>
+            </div>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>No content available.</p>
+{% endif %}
+{% endblock %}

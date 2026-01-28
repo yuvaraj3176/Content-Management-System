@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 class="page-title">Edit Content</h2>
+
+<div class="card">
+    <form method="post">
+        <label>Title</label>
+        <input type="text" name="title" value="{{ post.title }}" required>
+
+        <label>Content</label>
+        <textarea name="content" required>{{ post.content }}</textarea>
+
+        <button type="submit" class="btn">Update</button>
+    </form>
+</div>
+{% endblock %}
